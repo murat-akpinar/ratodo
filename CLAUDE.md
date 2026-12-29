@@ -21,6 +21,24 @@ account. Eleven flat modules in `src/`
 
 Never skip 2 or 3. Never report "done" for work that was not tested.
 
+## Summary when an item is done
+
+End a finished `todo.md` item with this, in the language of the conversation:
+
+```
+**Done:** ...
+**Changed files:** ...
+**Verification:** <command> → <result>; anything not checked is named here as not checked
+**Riskiest:** <the change hardest to undo if wrong, and what checked it; "none" if a revert undoes it all>
+**Handled:** <suggestions fixed now, or added to `todo.md`>
+**Asked:** <decisions put to the maintainer, with the answer>
+**Next item:** ...
+
+✅ Item done — commit, changelog, push done. You can /clear.
+```
+
+The last line names only the steps that really happened; a half-finished item does not get it.
+
 ## Releasing — the maintainer sees it first
 
 **`cargo publish` is permanent** (yanking is not withdrawing), and releases have
